@@ -1,4 +1,22 @@
-# Instructional-Redesign
+# Accounting, Reimagined · Instructional Redesign (v1)
+
+Interactive pages for an introductory accounting course, built for the CMU METALS capstone with Yale School of Management (Prof. Rick Antle). Learners work through activities instead of reading: sort what they own and owe, compare two balance sheets, drag transactions into the statement that explains a change, and see how the three flow statements fit together. Each page is a standalone block that embeds in the OLI Torus course platform.
+
+**Try it:** https://gaodegao35.github.io/Instructional-Redesign/ (start with Module 3 for the activity set)
+
+The team's next version (v2, with Rick Antle and Erika) is in [gaodegao35/Instructional_Redesign_v2](https://github.com/gaodegao35/Instructional_Redesign_v2).
+
+## How to use it
+
+Open any page link below; each runs on its own in the browser. Activities give immediate feedback, and the end of each page hands off to the next.
+
+## Role
+
+Gaode Gao: product design lead. Designed the activity flow and assessment checkpoints, built the first versions of several activities (balance sheet identity, transaction articulation, two snapshots, three flow statements, how they fit together), and set up the shared visual system in `shared.css`: type scale, colors and dark mode. Teammates Erika and Sarah built other activities and organized the pages into modules.
+
+---
+
+## Pages and hosting
 
 Static pages (minimal chrome) for OLI Torus **Webpage** blocks.
 
